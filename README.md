@@ -3,6 +3,8 @@
 LeetCode / NeetCode problems in Python.
 Filenames follow the format: `{leetcode_number}_{problem_name}.py`
 
+> **Note:** Claude is used only to update this README and to help explain/understand concepts — it is not used to write solution code directly.
+
 ---
 
 ## Progress
