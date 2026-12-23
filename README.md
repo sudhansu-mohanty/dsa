@@ -12,6 +12,7 @@ Filenames follow the format: `{leetcode_number}_{problem_name}.py`
 | # | Problem | Topic | Difficulty | Done |
 |---|---------|-------|------------|------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Arrays & Hashing | Easy | [x] |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Arrays & Hashing | Medium | [x] |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Arrays & Hashing | Easy | [x] |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Arrays & Hashing | Easy | [x] |
 
@@ -21,7 +22,7 @@ Filenames follow the format: `{leetcode_number}_{problem_name}.py`
 
 | Topic | Folder | Done |
 |-------|--------|------|
-| Arrays & Hashing | `arrays_hashing/` | 3 |
+| Arrays & Hashing | `arrays_hashing/` | 4 |
 | Two Pointers | `two_pointers/` | 0 |
 | Sliding Window | `sliding_window/` | 0 |
 | Stack | `stack/` | 0 |
