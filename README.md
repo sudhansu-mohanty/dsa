@@ -16,6 +16,7 @@ Filenames follow the format: `{leetcode_number}_{problem_name}.py`
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Arrays & Hashing | Easy | [x] |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Arrays & Hashing | Easy | [x] |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Arrays & Hashing | Medium | [x] |
+| 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Arrays & Hashing | Medium | [x] |
 
 ---
 
@@ -23,7 +24,7 @@ Filenames follow the format: `{leetcode_number}_{problem_name}.py`
 
 | Topic | Folder | Done |
 |-------|--------|------|
-| Arrays & Hashing | `arrays_hashing/` | 5 |
+| Arrays & Hashing | `arrays_hashing/` | 6 |
 | Two Pointers | `two_pointers/` | 0 |
 | Sliding Window | `sliding_window/` | 0 |
 | Stack | `stack/` | 0 |
